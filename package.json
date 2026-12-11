@@ -7,18 +7,28 @@
     "test": "nodemon --ext *"
   },
   "dependencies": {
-    "cookie-parser": "~1.4.4",
+    "cookie-parser": "^1.4.7",
     "debug": "~2.6.9",
-    "ejs": "~2.6.1",
-    "express": "~4.16.1",
+    "ejs": "^3.1.10",
+    "express": "^4.22.3",
     "http-errors": "~1.6.3",
-    "morgan": "~1.9.1",
-    "node-fetch": "^2.6.1"
+    "morgan": "^1.12.1",
+    "node-fetch": "^2.7.0"
   },
   "devDependencies": {
-    "connect-livereload": "^0.6.1",
-    "livereload": "^0.9.3",
-    "nodemon": "^2.0.15",
-    "reload": "^3.2.0"
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "brace-expansion": "^2.1.4",
+    "minimatch": "^11.0.8",
+    "braces": "^3.0.3",
+    "picomatch": "^2.3.2",
+    "semver": "^7.7.4",
+    "http-cache-semantics": "^4.1.1",
+    "minimist": "^1.2.8",
+    "node-fetch": "^2.7.0",
+    "proxy-addr": "^2.0.8",
+    "ws": "^8.23.2",
+    "url-parse": "^1.5.10"
   }
 }
